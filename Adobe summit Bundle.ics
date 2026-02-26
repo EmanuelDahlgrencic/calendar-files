@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IBM//Adobe Summit Bundle 2026//EN
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+
+BEGIN:VEVENT
+UID:cp6-20260420@ibm.com
+DTSTAMP:20260224T093953Z
+DTSTART:20260420T161500Z
+DTEND:20260420T164000Z
+SUMMARY:Adobe Summit Session: Adapt or Disappear – Winning with AI-Powered Search (CP6)
+DESCRIPTION:Join this focused Adobe Summit session exploring how leading brands are transforming customer experience with AI-powered search.\n\nModerated by Alexis Zamkow, Global Offering Leader at IBM.\n\nLearn how AI elevates discoverability, relevance, and personalization across industries.
+LOCATION:Adobe Summit Session Room CP6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:s712-20260420@ibm.com
+DTSTAMP:20260224T094036Z
+DTSTART:20260420T173000Z
+DTEND:20260420T183000Z
+SUMMARY:Adobe Summit Session: Three Ways to Grow Revenue with Agentic AI Orchestration (S712)
+DESCRIPTION:Explore practical, proven ways organizations are using agentic AI orchestration to drive measurable revenue growth.\n\nJay Trestain from IBM shares real examples of multi-agent systems accelerating marketing performance and unlocking new value streams.
+LOCATION:Adobe Summit Session Room S712
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:yardbird-20260421@ibm.com
+DTSTAMP:20260224T093440Z
+DTSTART:20260421T013000Z
+DTEND:20260421T033000Z
+SUMMARY:IBM Summit Celebration at Yardbird
+DESCRIPTION:Join IBM leaders and peers at our Adobe Summit evening celebration.\n\nEnjoy award-winning Southern cuisine, bourbon tastings, and a relaxed setting designed for meaningful conversations.
+LOCATION:Yardbird, The Venetian
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:s711-20260421@ibm.com
+DTSTAMP:20260224T093600Z
+DTSTART:20260421T193000Z
+DTEND:20260421T203000Z
+SUMMARY:Adobe Summit: 5 Lessons for Scaling an Agentic AI-Powered Marketing Operating Model (S711)
+DESCRIPTION:Senior IBM leaders share insights from implementing and scaling agentic AI-enabled marketing operating models.\n\nPractical lessons, proven frameworks, and enterprise examples.\n\nSpeakers include Pierre Charchaflian, Sandra Greiden, and Thomas Schäck.
+LOCATION:Adobe Summit Session Room S711
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+
+END:VCALENDAR
